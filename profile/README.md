@@ -33,7 +33,7 @@ Homelab E2E suite covers VM lifecycle, volumes, snapshots, tenant IAM, and L4 lo
 | **CNCF readiness** | https://github.com/virtfoundry/core/blob/main/docs/CNCF-CHECKLIST.md |
 | **Discussions** | https://github.com/virtfoundry/core/discussions |
 
-Current release: **0.14.0** (pin both charts). Terraform provider: **0.4.1**.
+Current release: **0.14.0** (pin both charts). Terraform provider: **0.5.0**.
 
 ```bash
 helm repo add virtfoundry https://virtfoundry.github.io/helm-charts
